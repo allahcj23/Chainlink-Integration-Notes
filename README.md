@@ -1,2 +1,15 @@
-# Chainlink-Integration-Notes
-Chainlink-Integration-Notes
+# Decentralized Oracle Tracker (去中心化预言机追踪)
+
+本仓库专注于研究和记录 Chainlink、Pyth 等预言机协议的工作原理、数据源聚合和安全机制。
+
+本仓库旨在：
+1.  追踪预言机如何为 DeFi、GameFi 提供可靠、防篡改的外部数据。
+2.  记录去中心化随机性（VRF）的应用场景。
+
+---
+
+## 📊 查看每日预言机笔记
+
+所有最新的预言机协议和数据安全笔记都记录在以下文件中：
+
+**👉 点击这里查看 [LINKS.md](./LINKS.md)**
